@@ -24,6 +24,8 @@ were not retagged.
 
 ## [Unreleased]
 
+## 1.4.0-beta.3 - 2026-12-29
+
 ### Added
 
 - [Visible] [Content] **A new optional restoration, off by default, makes cursed lights from Angband 4.0.5 go dark again.** With "Restore cursed light suppression" on, worn items that carried the light curse in 4.0.5 give no light: the ten 4.0.5 artifacts with that curse, the egos of Morgul and of the Nazgul, and twelve curse counterparts. An item keeps the marking after you remove its curse, and other cursed lights and sticky curses still give their normal light.
