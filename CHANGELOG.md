@@ -32,6 +32,7 @@ were not retagged.
 
 ### Changed
 
+- [Visible] [Compatibility] The mod now requires Neo Angband 1.23.0-beta.6 or later.
 - [Visible] [Compatibility] **Cutting Room Floor now needs a newer Neo Angband build.** Update Neo Angband to the build that provides mod API 2.6.0 before you run this version of the mod.
 
 ## 1.4.0-beta.2 - 2026-10-30
