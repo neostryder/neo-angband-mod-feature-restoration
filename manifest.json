@@ -5,10 +5,10 @@
     "id": "feature-restoration",
     "name": "Cutting Room Floor",
     "version": "1.4.0-beta.3",
-    "api": ">=2.6.0 <3.0.0",
+    "api": ">=2.10.0 <3.0.0",
     "runtime": "in-process",
     "engine": {
-      "range": ">=1.23.0-beta.6",
+      "range": ">=1.23.0-beta.8",
       "because": "The mod needs the game build that runs mod API 2 definitions from a mod folder, and restored content uses sticky-curse fields and the item-class ignore menu."
     },
     "dependencies": {
@@ -45,6 +45,13 @@
       "plugin"
     ],
     "rules": [
+      {
+        "flag": "feature-restoration.bargaining",
+        "title": "Restore shop bargaining",
+        "description": "Make and remember offers.",
+        "default": false,
+        "requiresReload": true
+      },
       {
         "flag": "feature-restoration.classic-search",
         "title": "Restore active searching",
