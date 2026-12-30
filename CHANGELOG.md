@@ -24,6 +24,8 @@ were not retagged.
 
 ## [Unreleased]
 
+## 1.4.0-beta.4 - 2026-12-30
+
 ### Added
 
 - [Visible] [UI] **Optional shop bargaining brings back offers and counteroffers when buying or selling.** Bargaining starts at the current price, and the shopkeeper concedes up to 10%, subject to available funds and the owner's purse. Successful prices are remembered for the current character by shop, known item kind, and whether the item was bought or sold. At the prompt, press Enter to accept, R to reuse a remembered price, or Escape to cancel. Home storage and autoplayer trades work as before and show no prompt.
