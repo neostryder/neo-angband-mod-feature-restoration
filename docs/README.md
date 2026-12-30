@@ -42,7 +42,7 @@ switch has no flag of its own, the game knows it by its section id instead.
 
 ## What it needs
 
-- **Engine:** `>=1.23.0-beta.1`
+- **Engine:** `>=1.23.0-beta.8`
 - **Shape:** `content`
 - **Facets:** `content`, `plugin`
 - **Capabilities:** `registry:store`, `registry:effect`, `registry:effect-info`, `registry:projection`, `registry:command`, `registry:glyph`, `registry:room`, `registry:ui-entry`, `keymap:write`, and `engine:access`
