@@ -74,6 +74,7 @@ import { createAdapter } from "./src/core-adapter-api2.js";
 import { LOSE_MEMORIES, loseMemoriesHandler } from "./src/lose-memories.js";
 import { CURSE_ARMOUR, CURSE_WEAPON, curseScrollHandler } from "./src/curse-scrolls.js";
 import { ignoreJunk } from "./src/junk-ignore.js";
+import { BARGAINING_FLAG, createBargaining } from "./src/bargaining.js";
 
 /** The engine names the spike command uses. */
 type SpikeEngine = Pick<EngineCore, "DDGRID" | "playerConfuseDir" | "gearObjectForUse">;
@@ -272,7 +273,11 @@ async function bindSearchKeys(mod: ModApi2): Promise<void> {
 }
 
 export default {
-  api: ">=2.6.0 <3.0.0",
+  api: ">=2.10.0 <3.0.0",
+
+  storeNegotiation({ flags }) {
+    return flags[BARGAINING_FLAG] === true ? createBargaining() : undefined;
+  },
 
   policies({ flags }): Api2Policies {
     return {
